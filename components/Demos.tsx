@@ -7,7 +7,7 @@ import { useEffect, useState, type ReactNode } from "react";
  * 실제 화면이 아니라 개념만 보여 주며, 데이터는 모두 가상.
  */
 
-const STEP_MS = 2600;
+const STEP_MS = 1800;
 
 function Player({ captions, children }: { captions: string[]; children: (step: number) => ReactNode }) {
   const n = captions.length;
@@ -278,7 +278,7 @@ function AnswerDemo() {
               <p className={bubbleQ + " transition-opacity " + (step >= 1 ? "" : "opacity-0")}>이 문의, 어떻게 처리해요?</p>
               <div className={"w-fit max-w-[90%] rounded-[10px] rounded-bl-[2px] bg-accent-bg px-3 py-2 text-sm transition-opacity " + (step >= 2 ? "" : "opacity-0")}>
                 <p className="text-xs font-semibold text-accent">업무 기록 기준 답변</p>
-                <p className="mt-1 font-semibold">예약 화면에서 날짜와 시간 선택. 2시간이 넘으면 사유 입력.</p>
+                <p className="mt-1 font-semibold">예약 화면에서 날짜와 시간 선택, 2시간이 넘으면 사유 입력</p>
               </div>
             </>
           ) : (
@@ -288,7 +288,7 @@ function AnswerDemo() {
               <p className={bubbleQ}>이 문의, 어떻게 처리해요?</p>
               <div className={"w-fit max-w-[90%] rounded-[10px] rounded-bl-[2px] bg-ink px-3 py-2 text-sm text-white transition-opacity " + (step === 4 ? "" : "opacity-0")}>
                 <p className="text-xs font-semibold text-white/70">담당자 확인 필요</p>
-                <p className="mt-1 font-semibold">판단이 필요한 건. 담당자 복귀 후 답변 예정.</p>
+                <p className="mt-1 font-semibold">판단이 필요한 건, 담당자 복귀 후 답변 예정</p>
               </div>
             </>
           )}

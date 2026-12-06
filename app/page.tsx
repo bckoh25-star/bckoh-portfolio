@@ -32,8 +32,9 @@ export default function Page() {
           문제를 먼저 발견하고, 필요한 도구는 AI로 직접 만드는 총무
         </p>
         <p className="mt-5 text-sm leading-[1.85] text-mute">
-          총무 7년차. 9,000명 규모 대기업부터 100~200명 스타트업까지 오피스, 협력업체, 복리후생, IT 자산 운영.
-          현재 약 200명 규모 회사에서 총무 단독 담당.
+          총무 7년차, 9,000명 규모 대기업부터 100~200명 스타트업까지 오피스, 협력업체, 복리후생, IT 자산 운영
+          <br />
+          현재 약 200명 규모 회사에서 총무 단독 담당
         </p>
         <div className="mt-7 flex flex-wrap gap-2">
           <a href="#projects" className="rounded-[8px] bg-ink px-5 py-3 text-sm font-semibold text-cream hover:bg-accent">
