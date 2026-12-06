@@ -70,13 +70,40 @@ button {
   0%, 12%, 100% { transform: scale(1); }
   6% { transform: scale(0.9); }
 }
-.th-on, .th-lit, .th-hot, .th-type, .th-press {
+@keyframes th-draw {
+  0% { stroke-dashoffset: 100; }
+  60%, 92% { stroke-dashoffset: 0; }
+  100% { stroke-dashoffset: 100; }
+}
+@keyframes th-pop {
+  0%, 42% { opacity: 0; }
+  50%, 92% { opacity: 1; }
+  100% { opacity: 0; }
+}
+@keyframes th-spin {
+  0% { transform: rotate(-60deg); }
+  45%, 100% { transform: rotate(0deg); }
+}
+@keyframes th-tab {
+  0%, 30% { background-color: var(--color-ink); color: #fff; }
+  33.3%, 100% { background-color: transparent; color: var(--color-mute); }
+}
+@keyframes th-phase {
+  0%, 30% { opacity: 1; }
+  33.3%, 100% { opacity: 0; }
+}
+.th-on, .th-lit, .th-hot, .th-type, .th-press, .th-draw, .th-pop, .th-tab, .th-phase {
   animation-duration: 4s;
   animation-iteration-count: infinite;
   animation-timing-function: ease-in-out;
   animation-fill-mode: backwards;
 }
 .th-on { animation-name: th-on; }
+.th-draw { animation-name: th-draw; animation-timing-function: linear; }
+.th-pop { animation-name: th-pop; }
+.th-spin { animation: th-spin 4s ease-in-out infinite; transform-origin: 32px 32px; }
+.th-tab { animation-name: th-tab; animation-duration: 6s; animation-timing-function: steps(1); }
+.th-phase { animation-name: th-phase; animation-duration: 6s; }
 .th-lit { animation-name: th-lit; }
 .th-hot { animation-name: th-hot; }
 .th-type { animation-name: th-type; }
