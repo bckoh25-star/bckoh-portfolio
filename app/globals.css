@@ -84,6 +84,11 @@ button {
   0% { transform: rotate(-60deg); }
   45%, 100% { transform: rotate(0deg); }
 }
+@keyframes th-bar {
+  from { width: 0; }
+  to { width: 100%; }
+}
+.th-bar { animation: th-bar linear both; }
 @keyframes th-tab {
   0%, 30% { background-color: var(--color-ink); color: #fff; }
   33.3%, 100% { background-color: transparent; color: var(--color-mute); }

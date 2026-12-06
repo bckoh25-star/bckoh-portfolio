@@ -107,6 +107,7 @@ export default function Page() {
               {EMAIL}
             </a>
           </p>
+          <p className="mt-2">이 페이지는 AI를 활용해 직접 만들고 배포</p>
           <p className="mt-2">© 2026 고병찬</p>
         </footer>
       </main>

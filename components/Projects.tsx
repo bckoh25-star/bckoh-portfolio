@@ -4,6 +4,7 @@ import { useEffect, useState, type ReactNode } from "react";
 import { projects, type Project } from "@/data/projects";
 import Why from "./Why";
 import Thumb from "./Thumbs";
+import Demo from "./Demos";
 
 function Chip({ children }: { children: ReactNode }) {
   return <span className="rounded-[6px] bg-panel px-2.5 py-1 text-xs font-medium">{children}</span>;
@@ -68,6 +69,10 @@ function Modal({ p, onClose }: { p: Project; onClose: () => void }) {
             <Label>해결</Label>
             <div className="mt-4">
               <Why why={p.why} />
+            </div>
+            <p className="mt-6 text-sm font-semibold">한눈에 보기</p>
+            <div className="mt-2">
+              <Demo key={p.no} no={p.no} />
             </div>
             {p.extra && (
               <>
@@ -137,13 +142,11 @@ export default function Projects() {
                 <span className="mt-2 block text-[24px] font-bold leading-[1.3] tracking-[-0.02em] sm:text-[28px]">
                   {p.title}
                 </span>
-                <span className="mt-4 flex flex-col gap-y-1.5 text-[15px] font-semibold">
-                  {(p.summary ?? p.outcomes).map((o) => (
-                    <span key={o} className="flex items-center gap-2">
-                      <span className="h-1.5 w-1.5 shrink-0 rounded-full bg-accent" />
-                      {o}
-                    </span>
-                  ))}
+                <span className="mt-4 grid grid-cols-[36px_1fr] gap-x-3 gap-y-1.5 text-[15px] leading-[1.6]">
+                  <span className="font-semibold text-mute">문제</span>
+                  <span>{p.problem}</span>
+                  <span className="font-semibold text-accent">해결</span>
+                  <span className="font-semibold">{p.solution}</span>
                 </span>
                 <span className="mt-5 block text-sm font-semibold text-mute group-hover:text-accent">상세 보기 →</span>
               </span>
