@@ -44,7 +44,7 @@ export default function Page() {
             href={`mailto:${EMAIL}`}
             className="rounded-[8px] border border-ink px-5 py-3 text-sm font-semibold hover:border-accent hover:text-accent"
           >
-            이메일
+            {EMAIL}
           </a>
         </div>
 
@@ -100,17 +100,6 @@ export default function Page() {
             ))}
           </ol>
         </section>
-
-        <footer id="contact" className="mt-24 text-xs leading-[1.8] text-mute">
-          <p>
-            연락처{" "}
-            <a href={`mailto:${EMAIL}`} className="font-semibold text-ink underline underline-offset-4 hover:text-accent">
-              {EMAIL}
-            </a>
-          </p>
-          <p className="mt-2">이 페이지는 AI를 활용해 직접 만들고 배포</p>
-          <p className="mt-2">© 2026 고병찬</p>
-        </footer>
       </main>
     </div>
   );
